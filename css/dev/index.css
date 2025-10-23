@@ -1,0 +1,23 @@
+.index__title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.index__sub-title {
+  font-size: 1.5625rem;
+  margin-bottom: 0.875rem;
+}
+.index__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9375rem;
+}
+.index__link {
+  font-size: 1rem;
+  transition: color 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), text-decoration 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+@media (any-hover: hover) {
+  .index__link:hover {
+    color: #434343;
+    text-decoration: underline;
+  }
+}

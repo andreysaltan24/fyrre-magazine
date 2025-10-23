@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>FYRRE MAGAZINE Articles</title>
+		<script type="module" crossorigin="" src="./js/articles-page.min.js?v=1761224839455"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1761224839455">
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1761224839455">
+		<link rel="modulepreload" crossorigin="" href="./js/marquee.min.js?v=1761224839455">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761224839455">
+		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761224839455">
+		<link rel="stylesheet" crossorigin="" href="./css/articles-page.min.css?v=1761224839455">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<picture>
+							<img alt="FYRRE magazine image logo" src="./assets/img/fyrre-magazine(logo).webp">
+						</picture>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Magazine</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Authors</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Podcast</a>
+								</li>
+							</ul>
+							<span class="menu__line"></span>
+							<div class="menu__social social-menu">
+								<a href="#!" class="social-menu__link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+							</div>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--articles-page articles-page">
+				<div class="articles-page__title title-articles title-articles__container">
+					<picture>
+						<source media="(max-width: 600px)" srcset="./assets/img/titles/magazine-600.webp" type="image/webp">
+						<source media="(max-width: 1200px)" srcset="./assets/img/titles/magazine-1200.webp" type="image/webp">
+						<img class="title-articles__image" alt="Image" src="./assets/img/titles/magazine.webp">
+					</picture>
+				</div>
+				<section class="articles-page__articles articles">
+					<div class="articles__container">
+						<div data-fls-tabs="" class="articles__categories categories tabs">
+							<div class="categories__head">
+								<div class="categories__pretitle">Categories</div>
+								<nav class="categories__navigation">
+									<button type="button" class="label categories__nav-button" data-filter="all">All</button>
+									<button type="button" class="label categories__nav-button" data-filter="art">art</button>
+									<button type="button" class="label categories__nav-button" data-filter="street art">Street Art</button>
+									<button type="button" class="label categories__nav-button" data-filter="sculptures">Sculptures</button>
+								</nav>
+							</div>
+							<div class="categories__content">
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__media">
+											<picture>
+												<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/hope-dies-last.webp">
+											</picture>
+										</a>
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Hope dies last</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/dont-close-your-eyes-little.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Don’t close your eyes</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">Sculptures</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-best-art-musems.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">The best art museums</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-devil-in-details.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">The devil is the details</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/an-indestructible-hope.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">An indestructible hope</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">street art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/street-art-festival.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Street art festival</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">Sculptures</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-chains-of-our-lives.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">The chains of our lives</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/throgh-the-eyes-of-street-artists.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Through the eyes of street artists</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">street art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/artists-who-want-to-rise-above.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Artists who want to rise above</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/secret-garden.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Secret garden</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/getting-real.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Getting real</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">street art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/most-colorful-places.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Most coloful places</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">street art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/keep-on-smiling.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Keep on Smiling</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/history-of-paper.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">History of Paper</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">Sculptures</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/how-are-you-really.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">How are you, really?</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/beautyof-colors.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Beauty of Colors</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/colorful-future.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Colorful Future</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<div class="post-article__label label">Sculptures</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/only-in-your-heart.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<a href="#!" class="post-article__link-title">
+											<h3 class="post-article__title title--mid">Only in Your Heart</h3>
+										</a>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+							</div>
+						</div>
+						<div class="categories__bottom">
+							<a href="#!" class="articles__link link link--icon-arrow-right">Next</a>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" data-fls-marquee-space="24" data-fls-marquee-speed="300" class="footer__news news">
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<div class="top-footer__inbox inbox">
+							<h2 class="inbox__title">Design News to your inbox</h2>
+							<form class="inbox__form" action="files/sendmail/sendmail.php" method="POST">
+								<input type="email" name="form[email]" data-error="Error" placeholder="Email" class="inbox__input">
+								<button data-fls-button="" type="submit" class="inbox__button button button--white">Sign Up</button>
+							</form>
+						</div>
+						<div class="top-footer__columns">
+							<div class="top-footer__column">
+								<a href="#!" class="top-footer__logo-link">
+									<picture>
+										<img alt="Image" src="./assets/img/fyrre-magazine(logo)-white.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Art</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Design</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Architecture</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Magazine</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Podcast</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Authors</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Styleguide</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Licensing</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Changelog</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__copy">© Designed by Pawel Gola - Handcoded with HTML, CSS & JS</div>
+						<div class="bottom-footer__social">
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

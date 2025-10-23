@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>FYRRE MAGAZINE Post</title>
+		<script type="module" crossorigin="" src="./js/magazine-post.min.js?v=1761224839457"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1761224839457">
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1761224839457">
+		<link rel="modulepreload" crossorigin="" href="./js/marquee.min.js?v=1761224839457">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761224839457">
+		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761224839457">
+		<link rel="stylesheet" crossorigin="" href="./css/magazine-post.min.css?v=1761224839457">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<picture>
+							<img alt="FYRRE magazine image logo" src="./assets/img/fyrre-magazine(logo).webp">
+						</picture>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Magazine</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Authors</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Podcast</a>
+								</li>
+							</ul>
+							<span class="menu__line"></span>
+							<div class="menu__social social-menu">
+								<a href="#!" class="social-menu__link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+							</div>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--magazine-post magazine-post">
+				<section class="magazine-post__navigation navigation">
+					<div class="navigation__container">
+						<a id="backButton" href="#!" class="navigation__link link link--reverse link--icon-arrow-left">Go Back</a>
+						<div class="navigation__page-name title--mid title--mid-up">Magazine</div>
+					</div>
+				</section>
+				<section class="magazine-post__hero-article hero-article">
+					<div class="hero-article__container">
+						<div class="hero-article__article-hero article-hero">
+							<div class="article-hero__content">
+								<h1 class="article-hero__title title--big">
+									Hope
+									<br>
+									dies last
+								</h1>
+								<div class="article-hero__text text--big">
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+              bibendum ut. Porttitor leo a diam.
+									</p>
+								</div>
+							</div>
+							<div class="article-hero__info">
+								<div class="article-hero__box">
+									<div class="article-hero__item">
+										<div class="article-hero__key key">Text</div>
+										<div class="article-hero__value value">Jakob Gronberg</div>
+									</div>
+									<div class="article-hero__item">
+										<div class="article-hero__key key">Date</div>
+										<div class="article-hero__value value">16. March 2022</div>
+									</div>
+									<div class="article-hero__item">
+										<div class="article-hero__key key">Read</div>
+										<div class="article-hero__value value">2 Min</div>
+									</div>
+								</div>
+								<div class="article-hero__label label">Art</div>
+							</div>
+							<div class="article-hero__media">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/articles/hope-dies-last-big-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/articles/hope-dies-last-big-1200.webp" type="image/webp">
+									<img class="article-hero__image" alt="Image" src="./assets/img/articles/hope-dies-last-big.webp">
+								</picture>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="magazine-post__article article">
+					<div class="article__container">
+						<div class="article__body">
+							<aside class="article__sidebar">
+								<div class="article__author author-article">
+									<div class="author-article__block">
+										<a href="#!" class="author-article__media">
+											<picture>
+												<img class="author-article__image image-hover image-hover--author" alt="Image" src="./assets/img/authors/jakob-gronberg.webp">
+											</picture>
+										</a>
+										<a href="#!" class="author-article__ttile-link">
+											<h5 class="author-article__name title--mid">Jakob Gronberg</h5>
+										</a>
+									</div>
+									<div class="author-article__info">
+										<div class="author-article__item">
+											<div class="author-article__key key">Date</div>
+											<div class="author-article__value value">16. March 2022</div>
+										</div>
+										<div class="author-article__item">
+											<div class="author-article__key key">Read</div>
+											<div class="author-article__value value">2 Min</div>
+										</div>
+										<div class="author-article__item">
+											<div class="author-article__key key">Share</div>
+											<div class="author-article__social">
+												<a href="#!" class="author-article__link social-link social-link--icon-instagram"></a>
+												<a href="#!" class="author-article__link social-link social-link--icon-twitter"></a>
+												<a href="#!" class="author-article__link social-link social-link--icon-youtube"></a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</aside>
+							<article class="article__content content-article">
+								<div class="content-article__pretitle text--big">
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+              bibendum ut. Porttitor leo a diam.
+									</p>
+								</div>
+								<div class="content-article__text text">
+									<p>
+										Porttitor rhoncus dolor purus non enim praesent elementum. Eget dolor morbi non arcu risus quis varius.
+              Posuere ac ut consequat semper viverra nam libero. In ornare quam viverra orci sagittis eu. Tristique
+              risus nec feugiat in fermentum posuere urna nec. Tempus quam pellentesque nec nam aliquam sem et.
+              Convallis a cras semper auctor neque vitae tempus quam pellentesque. Sollicitudin ac orci phasellus
+              egestas tellus rutrum tellus pellentesque. Sed egestas egestas fringilla phasellus faucibus scelerisque
+              eleifend donec pretium. Sit amet porttitor eget dolor morbi non arcu risus. Justo eget magna fermentum
+              iaculis eu non diam phasellus. Sit amet luctus venenatis lectus magna fringilla. Neque vitae tempus quam
+              pellentesque nec nam.
+									</p>
+									<p>
+										Tellus orci ac auctor augue mauris augue neque gravida. Tempus imperdiet nulla malesuada pellentesque elit
+              eget gravida cum sociis. Id eu nisl nunc mi ipsum faucibus vitae aliquet. Duis convallis convallis tellus
+              id interdum velit laoreet id. Vulputate mi sit amet mauris commodo quis. Semper viverra nam libero justo
+              laoreet sit amet. Eget nullam non nisi est sit. Nibh cras pulvinar mattis nunc sed blandit libero. Ac
+              felis donec et odio pellentesque diam volutpat. Quis varius quam quisque id diam vel quam elementum. Felis
+              bibendum ut tristique et egestas quis ipsum suspendisse ultrices. Id diam vel quam elementum pulvinar
+              etiam non. Non consectetur a erat nam at lectus urna duis convallis.
+									</p>
+								</div>
+								<blockquote class="content-article__quote quote">
+									<div class="quote__quotation-marks">“</div>
+									<div class="quote__box">
+										<h2 class="quote__title">
+											The greatest glory in living lies not in never falling, but in rising every time we fall.
+										</h2>
+										<cite class="quote__author">Nelson Mandela</cite>
+									</div>
+								</blockquote>
+								<div class="content-article__pretitle text--big">
+									<p>
+										Est pellentesque elit ullamcorper dignissim. Consectetur a erat nam at. Blandit libero volutpat sed cras
+              ornare arcu. Iaculis urna id volutpat lacus laoreet. Tincidunt ornare massa eget egestas purus viverra
+              accumsan in. Viverra ipsum nunc aliquet bibendum enim facilisis gravida neque.
+									</p>
+								</div>
+								<div class="content-article__text text">
+									<p>
+										Porttitor rhoncus dolor purus non enim praesent elementum. Eget dolor morbi non arcu risus quis varius.
+              Posuere ac ut consequat semper viverra nam libero. In ornare quam viverra orci sagittis eu. Tristique
+              risus nec feugiat in fermentum posuere urna nec. Tempus quam pellentesque nec nam aliquam sem et.
+              Convallis a cras semper auctor neque vitae tempus quam pellentesque. Sollicitudin ac orci phasellus
+              egestas tellus rutrum tellus pellentesque. Sed egestas egestas fringilla phasellus faucibus scelerisque
+              eleifend donec pretium. Sit amet porttitor eget dolor morbi non arcu risus. Justo eget magna fermentum
+              iaculis eu non diam phasellus. Sit amet luctus venenatis lectus magna fringilla. Neque vitae tempus quam
+              pellentesque nec nam.
+									</p>
+									<p>
+										Tellus orci ac auctor augue mauris augue neque gravida. Tempus imperdiet nulla malesuada pellentesque elit
+              eget gravida cum sociis. Id eu nisl nunc mi ipsum faucibus vitae aliquet. Duis convallis convallis tellus
+              id interdum velit laoreet id. Vulputate mi sit amet mauris commodo quis. Semper viverra nam libero justo
+              laoreet sit amet. Eget nullam non nisi est sit. Nibh cras pulvinar mattis nunc sed blandit libero. Ac
+              felis donec et odio pellentesque diam volutpat. Quis varius quam quisque id diam vel quam elementum. Felis
+              bibendum ut tristique et egestas quis ipsum suspendisse ultrices. Id diam vel quam elementum pulvinar
+              etiam non. Non consectetur a erat nam at lectus urna duis convallis.
+									</p>
+								</div>
+							</article>
+						</div>
+					</div>
+				</section>
+				<section class="magazine-post__posts posts">
+					<div class="posts__container">
+						<div class="posts__block-head block-head">
+							<h2 class="block-head__title title--big">Latest Posts</h2>
+							<a href="#!" class="block-head__link link link--icon-arrow-right">See all</a>
+						</div>
+						<div class="posts__body">
+							<article class="posts__article post-article">
+								<div class="post-article__head">
+									<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+									<div class="post-article__label label">art</div>
+								</div>
+								<a href="#!" class="post-article__media">
+									<picture>
+										<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/hope-dies-last.webp">
+									</picture>
+								</a>
+								<div class="post-article__body">
+									<a href="#!" class="post-article__link-title">
+										<h3 class="post-article__title title--mid">Hope dies last</h3>
+									</a>
+									<div class="post-article__text text">
+										<p>
+											Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                bibendum ut. Porttitor leo a diam.
+										</p>
+									</div>
+								</div>
+								<div class="post-article__bottom">
+									<div class="post-article__info">
+										<div class="post-article__key key">Text</div>
+										<div class="post-article__value value">Jakob Gronberg</div>
+									</div>
+									<div class="post-article__info">
+										<div class="post-article__key key">Duration</div>
+										<div class="post-article__value value">1 Min</div>
+									</div>
+								</div>
+							</article>
+							<article class="posts__article post-article">
+								<div class="post-article__head">
+									<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+									<div class="post-article__label label">art</div>
+								</div>
+								<a href="#!" class="post-article__media">
+									<picture>
+										<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/dont-close-your-eyes-little.webp">
+									</picture>
+								</a>
+								<div class="post-article__body">
+									<a href="#!" class="post-article__link-title">
+										<h3 class="post-article__title title--mid">Don’t close your eyes</h3>
+									</a>
+									<div class="post-article__text text">
+										<p>
+											Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                bibendum ut. Porttitor leo a diam.
+										</p>
+									</div>
+								</div>
+								<div class="post-article__bottom">
+									<div class="post-article__info">
+										<div class="post-article__key key">Text</div>
+										<div class="post-article__value value">Jakob Gronberg</div>
+									</div>
+									<div class="post-article__info">
+										<div class="post-article__key key">Duration</div>
+										<div class="post-article__value value">1 Min</div>
+									</div>
+								</div>
+							</article>
+							<article class="posts__article post-article">
+								<div class="post-article__head">
+									<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+									<div class="post-article__label label">Sculptures</div>
+								</div>
+								<a href="#!" class="post-article__media">
+									<picture>
+										<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-best-art-musems.webp">
+									</picture>
+								</a>
+								<div class="post-article__body">
+									<a href="#!" class="post-article__link-title">
+										<h3 class="post-article__title title--mid">The best art museums</h3>
+									</a>
+									<div class="post-article__text text">
+										<p>
+											Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                bibendum ut. Porttitor leo a diam.
+										</p>
+									</div>
+								</div>
+								<div class="post-article__bottom">
+									<div class="post-article__info">
+										<div class="post-article__key key">Text</div>
+										<div class="post-article__value value">Jakob Gronberg</div>
+									</div>
+									<div class="post-article__info">
+										<div class="post-article__key key">Duration</div>
+										<div class="post-article__value value">1 Min</div>
+									</div>
+								</div>
+							</article>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" data-fls-marquee-space="24" data-fls-marquee-speed="300" class="footer__news news">
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<div class="top-footer__inbox inbox">
+							<h2 class="inbox__title">Design News to your inbox</h2>
+							<form class="inbox__form" action="files/sendmail/sendmail.php" method="POST">
+								<input type="email" name="form[email]" data-error="Error" placeholder="Email" class="inbox__input">
+								<button data-fls-button="" type="submit" class="inbox__button button button--white">Sign Up</button>
+							</form>
+						</div>
+						<div class="top-footer__columns">
+							<div class="top-footer__column">
+								<a href="#!" class="top-footer__logo-link">
+									<picture>
+										<img alt="Image" src="./assets/img/fyrre-magazine(logo)-white.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Art</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Design</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Architecture</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Magazine</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Podcast</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Authors</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Styleguide</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Licensing</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Changelog</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__copy">© Designed by Pawel Gola - Handcoded with HTML, CSS & JS</div>
+						<div class="bottom-footer__social">
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

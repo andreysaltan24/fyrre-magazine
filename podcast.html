@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>FYRRE MAGAZINE Podcast</title>
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1761224839450"></script>
+		<script type="module" crossorigin="" src="./js/common.min.js?v=1761224839450"></script>
+		<script type="module" crossorigin="" src="./js/marquee.min.js?v=1761224839450"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761224839450">
+		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761224839450">
+		<link rel="stylesheet" crossorigin="" href="./css/podcast.min.css?v=1761224839450">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<picture>
+							<img alt="FYRRE magazine image logo" src="./assets/img/fyrre-magazine(logo).webp">
+						</picture>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Magazine</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Authors</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Podcast</a>
+								</li>
+							</ul>
+							<span class="menu__line"></span>
+							<div class="menu__social social-menu">
+								<a href="#!" class="social-menu__link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+							</div>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--podcast podcast-page">
+				<div class="podcast-page__title title-podcast title-podcast__container">
+					<picture>
+						<source media="(max-width: 600px)" srcset="./assets/img/titles/podcast-600.webp" type="image/webp">
+						<source media="(max-width: 1200px)" srcset="./assets/img/titles/podcast-1200.webp" type="image/webp">
+						<img class="title-podcast__image" alt="Image" src="./assets/img/titles/podcast.webp">
+					</picture>
+				</div>
+				<section class="podcast-page__podcasts podcasts">
+					<div class="podcasts__container">
+						<div class="podcasts__items">
+							<div class="podcasts__item item-podcast">
+								<div class="item-podcast__head">
+									<div class="item-podcast__number">01</div>
+									<a href="#!" class="item-podcast__cover podcast-cover podcast-cover--small">
+										<picture>
+											<img class="podcast-cover__image" alt="Image" src="./assets/img/podcast/ep-01.webp">
+										</picture>
+										<div class="podcast-cover__body podcast-cover__body--small">
+											<div class="podcast-cover__overlay-title podcast-cover__overlay-title--small">
+												<span>Fyrre</span>
+												<br>
+												Podcast
+											</div>
+											<div class="podcast-cover__about">
+												<div class="podcast-cover__episode podcast-cover__episode--small">Ep 01</div>
+												<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster arrow-poster--small"></div>
+											</div>
+										</div>
+									</a>
+									<a href="#!" class="item-podcast__title-link">
+										<h3 class="item-podcast__title title--mid">10 artists your should definitely know</h3>
+									</a>
+								</div>
+								<div class="item-podcast__bottom">
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Date</div>
+										<div datatime="16-03-2022" class="item-podcast__value value">16. March 2022</div>
+									</div>
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Duration</div>
+										<div class="item-podcast__value value">1hr 20min</div>
+									</div>
+									<a href="#!" class="item-podcast__link link link--icon-arrow-right">Listen</a>
+								</div>
+							</div>
+							<div class="podcasts__item item-podcast">
+								<div class="item-podcast__head">
+									<div class="item-podcast__number">02</div>
+									<a href="#!" class="item-podcast__cover podcast-cover podcast-cover--small">
+										<picture>
+											<img class="podcast-cover__image" alt="Image" src="./assets/img/podcast/ep-02.webp">
+										</picture>
+										<div class="podcast-cover__body podcast-cover__body--small">
+											<div class="podcast-cover__overlay-title podcast-cover__overlay-title--small">
+												<span>Fyrre</span>
+												<br>
+												Podcast
+											</div>
+											<div class="podcast-cover__about">
+												<div class="podcast-cover__episode podcast-cover__episode--small">Ep 02</div>
+												<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster arrow-poster--small"></div>
+											</div>
+										</div>
+									</a>
+									<a href="#!" class="item-podcast__title-link">
+										<h3 class="item-podcast__title title--mid">The art of movement</h3>
+									</a>
+								</div>
+								<div class="item-podcast__bottom">
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Date</div>
+										<div datatime="16-03-2022" class="item-podcast__value value">16. March 2022</div>
+									</div>
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Duration</div>
+										<div class="item-podcast__value value">1hr 20min</div>
+									</div>
+									<a href="#!" class="item-podcast__link link link--icon-arrow-right">Listen</a>
+								</div>
+							</div>
+							<div class="podcasts__item item-podcast">
+								<div class="item-podcast__head">
+									<div class="item-podcast__number">03</div>
+									<a href="#!" class="item-podcast__cover podcast-cover podcast-cover--small">
+										<picture>
+											<img class="podcast-cover__image" alt="Image" src="./assets/img/podcast/ep-03.webp">
+										</picture>
+										<div class="podcast-cover__body podcast-cover__body--small">
+											<div class="podcast-cover__overlay-title podcast-cover__overlay-title--small">
+												<span>Fyrre</span>
+												<br>
+												Podcast
+											</div>
+											<div class="podcast-cover__about">
+												<div class="podcast-cover__episode podcast-cover__episode--small">Ep 03</div>
+												<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster arrow-poster--small"></div>
+											</div>
+										</div>
+									</a>
+									<a href="#!" class="item-podcast__title-link">
+										<h3 class="item-podcast__title title--mid">Behind the scenes of the street art culture</h3>
+									</a>
+								</div>
+								<div class="item-podcast__bottom">
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Date</div>
+										<div datatime="16-03-2022" class="item-podcast__value value">16. March 2022</div>
+									</div>
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Duration</div>
+										<div class="item-podcast__value value">1hr 20min</div>
+									</div>
+									<a href="#!" class="item-podcast__link link link--icon-arrow-right">Listen</a>
+								</div>
+							</div>
+							<div class="podcasts__item item-podcast">
+								<div class="item-podcast__head">
+									<div class="item-podcast__number">04</div>
+									<a href="#!" class="item-podcast__cover podcast-cover podcast-cover--small">
+										<picture>
+											<img class="podcast-cover__image" alt="Image" src="./assets/img/podcast/ep-04.webp">
+										</picture>
+										<div class="podcast-cover__body podcast-cover__body--small">
+											<div class="podcast-cover__overlay-title podcast-cover__overlay-title--small">
+												<span>Fyrre</span>
+												<br>
+												Podcast
+											</div>
+											<div class="podcast-cover__about">
+												<div class="podcast-cover__episode podcast-cover__episode--small">Ep 04</div>
+												<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster arrow-poster--small"></div>
+											</div>
+										</div>
+									</a>
+									<a href="#!" class="item-podcast__title-link">
+										<h3 class="item-podcast__title title--mid">The hidden messages of Jack Nielson</h3>
+									</a>
+								</div>
+								<div class="item-podcast__bottom">
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Date</div>
+										<div datatime="16-03-2022" class="item-podcast__value value">16. March 2022</div>
+									</div>
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Duration</div>
+										<div class="item-podcast__value value">1hr 20min</div>
+									</div>
+									<a href="#!" class="item-podcast__link link link--icon-arrow-right">Listen</a>
+								</div>
+							</div>
+							<div class="podcasts__item item-podcast">
+								<div class="item-podcast__head">
+									<div class="item-podcast__number">05</div>
+									<a href="#!" class="item-podcast__cover podcast-cover podcast-cover--small">
+										<picture>
+											<img class="podcast-cover__image" alt="Image" src="./assets/img/podcast/ep-05.webp">
+										</picture>
+										<div class="podcast-cover__body podcast-cover__body--small">
+											<div class="podcast-cover__overlay-title podcast-cover__overlay-title--small">
+												<span>Fyrre</span>
+												<br>
+												Podcast
+											</div>
+											<div class="podcast-cover__about">
+												<div class="podcast-cover__episode podcast-cover__episode--small">Ep 05</div>
+												<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster arrow-poster--small"></div>
+											</div>
+										</div>
+									</a>
+									<a href="#!" class="item-podcast__title-link">
+										<h3 class="item-podcast__title title--mid">The Problem of today’s cultural development</h3>
+									</a>
+								</div>
+								<div class="item-podcast__bottom">
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Date</div>
+										<div datatime="16-03-2022" class="item-podcast__value value">16. March 2022</div>
+									</div>
+									<div class="item-podcast__info">
+										<div class="item-podcast__key key">Duration</div>
+										<div class="item-podcast__value value">1hr 20min</div>
+									</div>
+									<a href="#!" class="item-podcast__link link link--icon-arrow-right">Listen</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" data-fls-marquee-space="24" data-fls-marquee-speed="300" class="footer__news news">
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<div class="top-footer__inbox inbox">
+							<h2 class="inbox__title">Design News to your inbox</h2>
+							<form class="inbox__form" action="files/sendmail/sendmail.php" method="POST">
+								<input type="email" name="form[email]" data-error="Error" placeholder="Email" class="inbox__input">
+								<button data-fls-button="" type="submit" class="inbox__button button button--white">Sign Up</button>
+							</form>
+						</div>
+						<div class="top-footer__columns">
+							<div class="top-footer__column">
+								<a href="#!" class="top-footer__logo-link">
+									<picture>
+										<img alt="Image" src="./assets/img/fyrre-magazine(logo)-white.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Art</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Design</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Architecture</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Magazine</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Podcast</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Authors</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Styleguide</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Licensing</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Changelog</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__copy">© Designed by Pawel Gola - Handcoded with HTML, CSS & JS</div>
+						<div class="bottom-footer__social">
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

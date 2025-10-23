@@ -1,0 +1,135 @@
+/* #region title-podcast*/
+.title-authors__image {
+  width: 100%;
+  aspect-ratio: 1520/235;
+}
+
+/* #endregion*/
+/* #region authors*/
+.authors__items {
+  display: flex;
+  flex-direction: column;
+}
+.item-authors {
+  display: flex;
+  gap: 3.125rem;
+  flex-direction: column;
+  align-items: center;
+}
+.item-authors:not(:first-child) {
+  border-top: 0.0625rem solid #000;
+}
+.item-authors__head {
+  display: flex;
+  align-items: center;
+}
+.item-authors__image {
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.item-authors__bottom {
+  display: flex;
+  align-items: center;
+}
+.item-authors__info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+/* #endregion*/
+@media (max-width: 63.99875em) {
+  .item-authors__head {
+    max-width: 25rem;
+    justify-content: center;
+  }
+  .item-authors__link-name {
+    max-width: 9.375rem;
+    text-align: center;
+  }
+}
+@media (max-width: 20em) {
+  .authors-page__title {
+    padding-top: 1.5rem;
+  }
+  .authors-page__title {
+    padding-bottom: 3rem;
+  }
+  .authors-page__authors {
+    padding-top: 1.5rem;
+  }
+  .authors-page__authors {
+    padding-bottom: 3rem;
+  }
+  .item-authors:not(:first-child) {
+    padding-top: 1.5rem;
+  }
+  .item-authors:not(:last-child) {
+    padding-bottom: 1.5rem;
+  }
+  .item-authors__head {
+    gap: 2rem;
+  }
+  .item-authors__bottom {
+    gap: 2rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 96.875em) {
+  .authors-page__title {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .authors-page__title {
+    padding-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .authors-page__authors {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .authors-page__authors {
+    padding-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .item-authors:not(:first-child) {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .item-authors:not(:last-child) {
+    padding-bottom: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .item-authors__head {
+    gap: clamp( 2rem , 1.739837398375rem  +  1.3008130081vw , 3rem );
+  }
+  .item-authors__bottom {
+    gap: clamp( 2rem , 0.95934959349375rem  +  5.2032520325vw , 6rem );
+  }
+}
+@media (min-width: 50.56125em) {
+  .item-authors {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+@media (min-width: 96.875em) {
+  .authors-page__title {
+    padding-top: 3rem;
+  }
+  .authors-page__title {
+    padding-bottom: 6rem;
+  }
+  .authors-page__authors {
+    padding-top: 3rem;
+  }
+  .authors-page__authors {
+    padding-bottom: 6rem;
+  }
+  .item-authors:not(:first-child) {
+    padding-top: 3rem;
+  }
+  .item-authors:not(:last-child) {
+    padding-bottom: 3rem;
+  }
+  .item-authors__head {
+    gap: 3rem;
+  }
+  .item-authors__bottom {
+    gap: 6rem;
+  }
+}

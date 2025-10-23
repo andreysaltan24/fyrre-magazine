@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<meta name="keywords" content="art magazine, FYRRE Magazine, street art, contemporary art, podcasts, artists">
+		<meta name="description" content="Explore the latest articles, podcasts, and interviews on art and culture from FYRRE Magazine.">
+		<title>mainpage</title>
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1761224839456"></script>
+		<script type="module" crossorigin="" src="./js/common.min.js?v=1761224839456"></script>
+		<script type="module" crossorigin="" src="./js/marquee.min.js?v=1761224839456"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761224839456">
+		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761224839456">
+		<link rel="stylesheet" crossorigin="" href="./css/mainpage.min.css?v=1761224839456">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<picture>
+							<img alt="FYRRE magazine image logo" src="./assets/img/fyrre-magazine(logo).webp">
+						</picture>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Magazine</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Authors</a>
+								</li>
+								<li class="menu__item">
+									<a href="#!" class="menu__link">Podcast</a>
+								</li>
+							</ul>
+							<span class="menu__line"></span>
+							<div class="menu__social social-menu">
+								<a href="#!" class="social-menu__link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+								<a href="#!" class="social-menu__link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+							</div>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--mainpage mainpage">
+				<section class="mainpage__hero hero">
+					<div class="hero__container">
+						<div class="hero__media">
+							<img class="hero__image" src="./assets/img/titles/art-_-life.png" alt="Art & Life cover image for FYRRE Magazine">
+						</div>
+						<div class="hero__newsticker newsticker">
+							<div class="newsticker__pretitle">News Ticker+++</div>
+							<div data-fls-marquee="" data-fls-marquee-space="24" data-fls-marquee-speed="350" data-fls-marquee-pause="" class="newsticker__news" aria-label="Latest news ticker">
+								<a href="#!" class="newsticker__new-link">Lorem ipsum dolor sit amet, consectetur adipiscing elit +++</a>
+								<a href="#!" class="newsticker__new-link">Lorem ipsum dolor sit amet, consectetur adipiscing elit +++</a>
+								<a href="#!" class="newsticker__new-link">Lorem ipsum dolor sit amet, consectetur adipiscing elit +++</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="mainpage__lead-article lead-article">
+					<div class="lead-article__container">
+						<article class="lead-article__article article-lead">
+							<a href="#!" class="article-lead__link">
+								<h1 class="article-lead__title title title--big">Don’t close your eyes</h1>
+							</a>
+							<div class="article-lead__content">
+								<div class="article-lead__text">
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+              bibendum ut. Porttitor leo a diam.
+									</p>
+								</div>
+								<div class="article-lead__block">
+									<div class="article-lead__info">
+										<div class="article-lead__item">
+											<div class="article-lead__key key">Text</div>
+											<div class="article-lead__value value">Jakob Gronberg</div>
+										</div>
+										<div class="article-lead__item">
+											<div class="article-lead__key key">Date</div>
+											<div datetime="16-03-2022" class="article-lead__value value">16. March 2022</div>
+										</div>
+										<div class="article-lead__item">
+											<div class="article-lead__key key">Duration</div>
+											<div class="article-lead__value value">1 Min</div>
+										</div>
+									</div>
+									<div class="article-lead__label label">Art</div>
+								</div>
+							</div>
+							<div class="article-lead__media">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/articles/dont-close-your-eyes-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/articles/dont-close-your-eyes-1200.webp" type="image/webp">
+									<img class="article-lead__image" alt="Artwork for 'Don’t Close Your Eyes' article in FYRRE Magazine" src="./assets/img/articles/dont-close-your-eyes.webp">
+								</picture>
+							</div>
+						</article>
+					</div>
+				</section>
+				<section class="mainpage__magazine-articles magazine-articles">
+					<div class="magazine-articles__container">
+						<div class="magazine-articles__body">
+							<div class="magazine-articles__items">
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Artwork for 'Hope Dies Last' article in FYRRE Magazine" src="./assets/img/articles/hope-dies-last.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">Hope dies last</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">Art</div>
+										</div>
+									</div>
+								</article>
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Illustration for 'The Best Art Museums' article in FYRRE Magazine" src="./assets/img/articles/the-best-art-musems.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">The best art museums</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">Sculptures</div>
+										</div>
+									</div>
+								</article>
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Image for 'The Devil Is in the Details' article in FYRRE Magazine" src="./assets/img/articles/the-devil-in-details.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">The devil is the details</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">Art</div>
+										</div>
+									</div>
+								</article>
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Artwork for 'An Indestructible Hope' article in FYRRE Magazine" src="./assets/img/articles/an-indestructible-hope.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">An inde­struc­tible hope</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">Art</div>
+										</div>
+									</div>
+								</article>
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Street art image for 'Street Art Festival' article in FYRRE Magazine" src="./assets/img/articles/street-art-festival.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">Street art festival</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">street Art</div>
+										</div>
+									</div>
+								</article>
+								<article class="magazine-articles__magazine-article magazine-article">
+									<a href="#!" class="magazine-article__media-link">
+										<picture>
+											<img class="magazine-article__image image-hover image-hover--article" alt="Street artist perspective for 'Through the Eyes of Street Artists' article in FYRRE Magazine" src="./assets/img/articles/throgh-the-eyes-of-street-artists.webp">
+										</picture>
+									</a>
+									<div class="magazine-article__content content-magazine-article">
+										<a href="#!" class="content-magazine-article__title-link title--mid">
+											<h3 class="content-magazine-article__title title--mid">Through the eyes of street artists</h3>
+										</a>
+										<div class="content-magazine-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+										<div class="content-magazine-article__block block-magazine-article">
+											<div class="block-magazine-article__info">
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Text</div>
+													<div class="block-magazine-article__value value">Jakob Gronberg</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Date</div>
+													<div datetime="16-03-2022" class="block-magazine-article__value value">16. March 2022</div>
+												</div>
+												<div class="block-magazine-article__item">
+													<div class="block-magazine-article__key key">Read</div>
+													<div class="block-magazine-article__value value">1 Min</div>
+												</div>
+											</div>
+											<div class="block-magazine-article__label label">street Art</div>
+										</div>
+									</div>
+								</article>
+							</div>
+							<aside class="magazine-articles__magazine magazine">
+								<div class="magazine__head">
+									<div class="magazine__eyebrow">Printmagazine</div>
+									<div datetime="03-2022" class="magazine__date">03/2022</div>
+								</div>
+								<div class="magazine__poster poster">
+									<div class="poster__cover magazine-cover">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/magazine-cover-600.webp" type="image/webp">
+											<img class="magazine-cover__image" alt="FYRRE Magazine March 2022 issue cover" src="./assets/img/magazine-cover.webp">
+										</picture>
+										<div class="magazine-cover__body">
+											<h3 class="magazine-cover__title">
+												<span>Fyrre</span>
+												<br>
+												Magazin
+											</h3>
+											<div class="magazine-cover__block block-magazine">
+												<div class="block-magazine__box box">
+													<div class="box__badge badge">
+														<div class="badge__tag">Exclusive</div>
+														<div class="badge__author">
+															Jacob
+															<br>
+															Gronberg
+														</div>
+														<div class="badge__line"></div>
+														<div class="badge__title">Interview</div>
+													</div>
+													<div class="box__date">03/2022</div>
+												</div>
+												<div class="block-magazine__arrow block-magazine__arrow--icon-arrow-poster arrow-poster"></div>
+											</div>
+										</div>
+									</div>
+									<a data-fls-button="" href="#!" class="poster__button button">Button</a>
+								</div>
+								<div class="magazine__most-popular most-popular">
+									<div class="most-popular__pretitle">Most Popular</div>
+									<div class="most-popular__items">
+										<div class="most-popular__item item-popular">
+											<div class="item-popular__number">01</div>
+											<div class="item-popular__box">
+												<a href="#!" class="item-popular__link-title">
+													<h4 class="item-popular__title">Street art festival</h4>
+												</a>
+												<div class="item-popular__info">
+													<div class="item-popular__key key">Text</div>
+													<div class="item-popular__value value">Cristofer Vaccaro</div>
+												</div>
+											</div>
+										</div>
+										<div class="most-popular__item item-popular">
+											<div class="item-popular__number">02</div>
+											<div class="item-popular__box">
+												<a href="#!" class="item-popular__link-title">
+													<h4 class="item-popular__title">Hope dies last</h4>
+												</a>
+												<div class="item-popular__info">
+													<div class="item-popular__key key">Text</div>
+													<div class="item-popular__value value">Anne Henry</div>
+												</div>
+											</div>
+										</div>
+										<div class="most-popular__item item-popular">
+											<div class="item-popular__number">03</div>
+											<div class="item-popular__box">
+												<a href="#!" class="item-popular__link-title">
+													<h4 class="item-popular__title">Artists who want to rise above</h4>
+												</a>
+												<div class="item-popular__info">
+													<div class="item-popular__key key">Text</div>
+													<div class="item-popular__value value">Anna Nielsen</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="magazine__newsletter newsletter">
+									<div class="newsletter__pretitle">NewsLetter</div>
+									<h3 class="newsletter__title title--mid">Design News to your inbox</h3>
+									<form class="newsletter__form" action="files/sendmail/sendmail.php" method="POST">
+										<input type="text" name="form[email]" data-error="Error" placeholder="Email" class="newsletter__input" required>
+										<button type="submit" class="newsletter__button button">Sign up</button>
+									</form>
+								</div>
+							</aside>
+						</div>
+						<a href="#!" class="magazine-articles__link link link--icon-arrow-right">All articles</a>
+					</div>
+				</section>
+				<section class="mainpage__podcasts podcasts">
+					<div class="podcasts__container">
+						<div class="podcasts__block-head block-head">
+							<h2 class="block-head__title title--big">Podcast</h2>
+							<a href="#!" class="block-head__link link link--icon-arrow-right">All Episodes</a>
+						</div>
+						<div class="podcasts__items">
+							<div class="podcasts__item podcast">
+								<a href="#!" class="podcast__cover podcast-cover">
+									<picture>
+										<img class="podcast-cover__image" alt="Cover for FYRRE Podcast Episode 05: The Problem of Today’s Cultural Development" src="./assets/img/podcast/ep-05.webp">
+									</picture>
+									<div class="podcast-cover__body">
+										<div class="podcast-cover__overlay-title">
+											<span>Fyrre</span>
+											<br>
+											Podcast
+										</div>
+										<div class="podcast-cover__about">
+											<div class="podcast-cover__episode">Ep 05</div>
+											<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster"></div>
+										</div>
+									</div>
+								</a>
+								<a href="#!" class="podcast__title title--mid">The Problem of today’s cultural development</a>
+								<div class="podcast__block block-podcast">
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Date</div>
+										<div datetime="16-06-2022" class="block-podcast__value value">16.06.2022</div>
+									</div>
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Duration</div>
+										<div class="block-podcast__value value">1h 20 Min</div>
+									</div>
+								</div>
+							</div>
+							<div class="podcasts__item podcast">
+								<a href="#!" class="podcast__cover podcast-cover">
+									<picture>
+										<img class="podcast-cover__image" alt="Cover for FYRRE Podcast Episode 04: The Hidden Messages of Jack Nielson" src="./assets/img/podcast/ep-04.webp">
+									</picture>
+									<div class="podcast-cover__body">
+										<div class="podcast-cover__overlay-title">
+											<span>Fyrre</span>
+											<br>
+											Podcast
+										</div>
+										<div class="podcast-cover__about">
+											<div class="podcast-cover__episode">Ep 04</div>
+											<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster"></div>
+										</div>
+									</div>
+								</a>
+								<a href="#!" class="podcast__title title--mid">The hidden messages of Jack Nielson</a>
+								<div class="podcast__block block-podcast">
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Date</div>
+										<div datetime="16-06-2022" class="block-podcast__value value">16.06.2022</div>
+									</div>
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Duration</div>
+										<div class="block-podcast__value value">60 Min</div>
+									</div>
+								</div>
+							</div>
+							<div class="podcasts__item podcast">
+								<a href="#!" class="podcast__cover podcast-cover">
+									<picture>
+										<img class="podcast-cover__image" alt="Cover for FYRRE Podcast Episode 03: Behind the Scenes of Street Art Culture" src="./assets/img/podcast/ep-03.webp">
+									</picture>
+									<div class="podcast-cover__body">
+										<div class="podcast-cover__overlay-title">
+											<span>Fyrre</span>
+											<br>
+											Podcast
+										</div>
+										<div class="podcast-cover__about">
+											<div class="podcast-cover__episode">Ep 03</div>
+											<div class="podcast-cover__arrow podcast-cover__arrow--icon-arrow-poster arrow-poster"></div>
+										</div>
+									</div>
+								</a>
+								<a href="#!" class="podcast__title title--mid">Behind the scenes of the street art culture</a>
+								<div class="podcast__block block-podcast">
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Date</div>
+										<div datetime="16-06-2022" class="block-podcast__value value">16.06.2022</div>
+									</div>
+									<div class="block-podcast__item">
+										<div class="block-podcast__key key">Duration</div>
+										<div class="block-podcast__value value">45 Min</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="mainpage__authors authors">
+					<div class="authors__container">
+						<div class="authors__block-head block-head">
+							<h2 class="block-head__title title--big">Authors</h2>
+							<a href="#!" class="block-head__link link link--icon-arrow-right">All Authors</a>
+						</div>
+						<div class="authors__items">
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Jakob Grønberg, artist from Berlin, FYRRE Magazine" src="./assets/img/authors/jakob-gronberg.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Jakob Grønberg</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Artist</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">Berlin</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Louise Jensen, artist from Stockholm, FYRRE Magazine" src="./assets/img/authors/louise-jensen.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Louise Jensen</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Artist</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">Stockholm</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Anne Henry, photographer from New York, FYRRE Magazine" src="./assets/img/authors/anne-henry.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Anne Henry</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Photograph</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">New York</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Anna Nielsen, columnist from Copenhagen, FYRRE Magazine" src="./assets/img/authors/anna-nielsen.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Anna Nielsen</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Columnists</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">Copenhagen</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Jane Cooper, artist from Berlin, FYRRE Magazine" src="./assets/img/authors/jane-cooper.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Jane Cooper</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Artist</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">Berlin</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="authors__author author">
+								<a href="#!" class="author__link-image">
+									<picture>
+										<img class="author__image image-hover image-hover--author" alt="Portrait of Cristofer Vaccaro, artist from Lisbon, FYRRE Magazine" src="./assets/img/authors/cristofer-vaccaro.webp">
+									</picture>
+								</a>
+								<div class="author__block block-author">
+									<a href="#!" class="block-author__link-name title--mid">Cristofer Vaccaro</a>
+									<div class="block-author__info">
+										<div class="block-author__profession">
+											<div class="block-author__key key">Job</div>
+											<div class="block-author__value value">Artist</div>
+										</div>
+										<div class="block-author__city">
+											<div class="block-author__key key">City</div>
+											<div class="block-author__value value">Lisbon</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" data-fls-marquee-space="24" data-fls-marquee-speed="300" class="footer__news news">
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+					<div class="news__item">Newsletter+++</div>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<div class="top-footer__inbox inbox">
+							<h2 class="inbox__title">Design News to your inbox</h2>
+							<form class="inbox__form" action="files/sendmail/sendmail.php" method="POST">
+								<input type="email" name="form[email]" data-error="Error" placeholder="Email" class="inbox__input">
+								<button data-fls-button="" type="submit" class="inbox__button button button--white">Sign Up</button>
+							</form>
+						</div>
+						<div class="top-footer__columns">
+							<div class="top-footer__column">
+								<a href="#!" class="top-footer__logo-link">
+									<picture>
+										<img alt="Image" src="./assets/img/fyrre-magazine(logo)-white.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Art</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Design</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Architecture</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Magazine</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Podcast</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Authors</a>
+									</li>
+								</ul>
+							</div>
+							<div class="top-footer__column column">
+								<ul class="column__list">
+									<li class="column__item">
+										<a href="#!" class="column__link">Styleguide</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Licensing</a>
+									</li>
+									<li class="column__item">
+										<a href="#!" class="column__link">Changelog</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__copy">© Designed by Pawel Gola - Handcoded with HTML, CSS & JS</div>
+						<div class="bottom-footer__social">
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-instagram" aria-label="Instagram"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-twitter" aria-label="Twitter"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-youtube" aria-label="YouTube"></a>
+							<a href="#!" class="bottom-footer__social-link social-link social-link--icon-rss" aria-label="RSS feed"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

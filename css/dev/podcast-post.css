@@ -1,0 +1,198 @@
+/* #region episodes*/
+.episodes__body {
+  display: grid;
+  grid-template-columns: minmax(auto, 1fr);
+}
+/* #endregion*/
+/* #redion episode*/
+.episode__container {
+  max-width: 76.875rem;
+}
+.episode__body {
+  display: grid;
+  grid-template-columns: minmax(min(21.875rem, 100%), 1fr) minmax(auto, 45.125rem);
+}
+.episode-sound__listen {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.episode-sound__listen-on {
+  font-size: 1.25rem;
+}
+.episode-sound__info {
+  border-top: 0.0625rem solid #000;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.episode-sound__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.episode-sound__social {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.sound-social {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.sound-social__link {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content-episode * {
+  margin-bottom: 1.5rem;
+}
+.content-episode *:last-child {
+  margin-bottom: 0;
+}
+.content-episode__eyebrow {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.content-episode__title {
+  font-weight: 900;
+  margin-bottom: 2rem;
+}
+.content-episode__text-episode {
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 181%; /* 40/22 */
+}
+
+/* #endregion*/
+
+@media (max-width: 47.99875em) {
+  .episode__body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 20em) {
+  .podcast-post__episode {
+    padding-top: 1.5rem;
+  }
+  .podcast-post__episode {
+    padding-bottom: 2.6875rem;
+  }
+  .podcast-post__episodes {
+    padding-top: 2.6875rem;
+  }
+  .podcast-post__episodes {
+    padding-bottom: 2.6875rem;
+  }
+  .episode__body {
+    gap: 2rem;
+  }
+  .episode-sound__podcast {
+    margin-bottom: 1rem;
+  }
+  .episode-sound__listen {
+    margin-bottom: 1rem;
+  }
+  .episode-sound__info {
+    padding-top: 1.5rem;
+  }
+  .content-episode__title {
+    font-size: 3.125rem;
+  }
+}
+
+@media (min-width: 20em) and (max-width: 96.875em) {
+  .podcast-post__episode {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .podcast-post__episode {
+    padding-bottom: clamp( 2.6875rem , 1.98831300813125rem  +  3.4959349593vw , 5.375rem );
+  }
+  .podcast-post__episodes {
+    padding-top: clamp( 2.6875rem , 1.98831300813125rem  +  3.4959349593vw , 5.375rem );
+  }
+  .podcast-post__episodes {
+    padding-bottom: clamp( 2.6875rem , 1.98831300813125rem  +  3.4959349593vw , 5.375rem );
+  }
+  .episode__body {
+    gap: clamp( 2rem , 1.47967479675rem  +  2.6016260163vw , 4rem );
+  }
+  .episode-sound__podcast {
+    margin-bottom: clamp( 1rem , 0.739837398375rem  +  1.3008130081vw , 2rem );
+  }
+  .episode-sound__listen {
+    margin-bottom: clamp( 1rem , 0.739837398375rem  +  1.3008130081vw , 2rem );
+  }
+  .episode-sound__info {
+    padding-top: clamp( 1.5rem , 1.3699186991875rem  +  0.6504065041vw , 2rem );
+  }
+  .content-episode__title {
+    font-size: clamp( 3.125rem , 2.79979674796875rem  +  1.6260162602vw , 4.375rem );
+  }
+}
+
+@media (min-width: 47.99875em) and (min-width: 96.875em) {
+  .content-episode__title {
+    font-size: 6.25rem;
+  }
+}
+
+@media (min-width: 47.99875em) and (min-width: 20em) and (max-width: 96.875em) {
+  .content-episode__title {
+    font-size: clamp( 1.875rem , 0.7367886178875rem  +  5.6910569106vw , 6.25rem );
+  }
+}
+
+@media (min-width: 47.99875em) and (max-width: 20em) {
+  .content-episode__title {
+    font-size: 1.875rem;
+  }
+}
+
+@media (min-width: 47.99875em) {
+  .episodes__body {
+    grid-template-columns: repeat(2, minmax(auto, 31.625rem));
+  }
+}
+
+@media (min-width: 63.99875em) {
+  .episodes__body {
+    grid-template-columns: repeat(3, minmax(auto, 31.625rem));
+  }
+}
+
+@media (min-width: 96.875em) {
+  .podcast-post__episode {
+    padding-top: 3rem;
+  }
+  .podcast-post__episode {
+    padding-bottom: 5.375rem;
+  }
+  .podcast-post__episodes {
+    padding-top: 5.375rem;
+  }
+  .podcast-post__episodes {
+    padding-bottom: 5.375rem;
+  }
+  .episode__body {
+    gap: 4rem;
+  }
+  .episode-sound__podcast {
+    margin-bottom: 2rem;
+  }
+  .episode-sound__listen {
+    margin-bottom: 2rem;
+  }
+  .episode-sound__info {
+    padding-top: 2rem;
+  }
+  .content-episode__title {
+    font-size: 4.375rem;
+  }
+}

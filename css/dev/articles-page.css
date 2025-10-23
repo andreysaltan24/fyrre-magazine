@@ -1,0 +1,107 @@
+/* #region title-articles*/
+.title-articles__image {
+  width: 100%;
+  aspect-ratio: 1520/235;
+}
+
+/* #endregion*/
+/* #region articles*/
+.categories__head {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+.categories__head {
+  gap: 0.625rem;
+}
+.categories__pretitle {
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.categories__navigation {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.categories__content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(31.625rem, 100%), 1fr));
+}
+.categories__bottom {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* #endregion*/
+
+@media (max-width: 20em) {
+  .articles-page__title {
+    padding-top: 1.5rem;
+  }
+  .articles-page__title {
+    padding-bottom: 1.5rem;
+  }
+  .articles-page__articles {
+    padding-top: 1.5rem;
+  }
+  .articles-page__articles {
+    padding-bottom: 3rem;
+  }
+  .articles__categories {
+    margin-bottom: 3rem;
+  }
+  .categories__head {
+    margin-bottom: 2.1875rem;
+  }
+}
+
+@media (min-width: 20em) and (max-width: 96.875em) {
+  .articles-page__title {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .articles-page__title {
+    padding-bottom: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .articles-page__articles {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .articles-page__articles {
+    padding-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .articles__categories {
+    margin-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .categories__head {
+    margin-bottom: clamp( 2.1875rem , 1.66717479675rem  +  2.6016260163vw , 4.1875rem );
+  }
+}
+
+@media (min-width: 29.99875em) {
+  .categories__head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 96.875em) {
+  .articles-page__title {
+    padding-top: 3rem;
+  }
+  .articles-page__title {
+    padding-bottom: 3rem;
+  }
+  .articles-page__articles {
+    padding-top: 3rem;
+  }
+  .articles-page__articles {
+    padding-bottom: 6rem;
+  }
+  .articles__categories {
+    margin-bottom: 6rem;
+  }
+  .categories__head {
+    margin-bottom: 4.1875rem;
+  }
+}

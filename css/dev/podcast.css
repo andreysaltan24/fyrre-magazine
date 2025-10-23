@@ -1,0 +1,148 @@
+/* #region title-podcast*/
+.title-podcast__image {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1520/235;
+}
+
+/* #endregion*/
+/* #region podcasts*/
+.podcasts__items {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.item-podcast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.item-podcast:not(:last-child) {
+  border-top: 0.0625rem solid #000;
+}
+.item-podcast__head {
+  flex: 0 1 60%;
+  display: flex;
+  align-items: center;
+}
+.item-podcast__number {
+  min-width: 1.875rem;
+  font-size: 1.5rem;
+  line-height: 120%; /* 29/24 */
+  font-weight: 600;
+}
+.item-podcast__bottom {
+  flex: 0 1 40%;
+  justify-content: flex-end;
+  display: flex;
+  align-items: center;
+}
+.item-podcast__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+/* #endregion*/
+@media (max-width: 63.99875em) {
+  .item-podcast {
+    flex-direction: column;
+  }
+  .item-podcast__head {
+    flex-direction: column;
+  }
+  .item-podcast__title-link {
+    text-align: center;
+  }
+}
+@media (max-width: 20em) {
+  .podcast-page__title {
+    padding-top: 1.5rem;
+  }
+  .podcast-page__title {
+    padding-bottom: 3rem;
+  }
+  .podcast-page__podcasts {
+    padding-top: 3rem;
+  }
+  .podcast-page__podcasts {
+    padding-bottom: 3rem;
+  }
+  .item-podcast {
+    gap: 3.125rem;
+  }
+  .item-podcast:not(:first-child) {
+    padding-bottom: 1.5rem;
+  }
+  .item-podcast:not(:last-child) {
+    padding-top: 1.5rem;
+  }
+  .item-podcast__head {
+    gap: 2rem;
+  }
+  .item-podcast__bottom {
+    gap: 1.625rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 96.875em) {
+  .podcast-page__title {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .podcast-page__title {
+    padding-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .podcast-page__podcasts {
+    padding-top: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .podcast-page__podcasts {
+    padding-bottom: clamp( 3rem , 2.219512195125rem  +  3.9024390244vw , 6rem );
+  }
+  .item-podcast {
+    gap: clamp( 3.125rem , 1.84044715446875rem  +  6.4227642276vw , 8.0625rem );
+  }
+  .item-podcast:not(:first-child) {
+    padding-bottom: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .item-podcast:not(:last-child) {
+    padding-top: clamp( 1.5rem , 1.1097560975625rem  +  1.9512195122vw , 3rem );
+  }
+  .item-podcast__head {
+    gap: clamp( 2rem , 1.47967479675rem  +  2.6016260163vw , 4rem );
+  }
+  .item-podcast__bottom {
+    gap: clamp( 1.625rem , 1.0071138211375rem  +  3.0894308943vw , 4rem );
+  }
+}
+@media (min-width: 79.06125em) {
+  .item-podcast__info {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+@media (min-width: 96.875em) {
+  .podcast-page__title {
+    padding-top: 3rem;
+  }
+  .podcast-page__title {
+    padding-bottom: 6rem;
+  }
+  .podcast-page__podcasts {
+    padding-top: 6rem;
+  }
+  .podcast-page__podcasts {
+    padding-bottom: 6rem;
+  }
+  .item-podcast {
+    gap: 8.0625rem;
+  }
+  .item-podcast:not(:first-child) {
+    padding-bottom: 3rem;
+  }
+  .item-podcast:not(:last-child) {
+    padding-top: 3rem;
+  }
+  .item-podcast__head {
+    gap: 4rem;
+  }
+  .item-podcast__bottom {
+    gap: 4rem;
+  }
+}
