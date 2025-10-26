@@ -39,6 +39,10 @@
   display: grid;
   grid-template-columns: minmax(min(20rem, 100%), 1fr) minmax(auto, 38.5rem);
 }
+.article__author {
+  position: sticky;
+  top: 0.9375rem;
+}
 
 .author-article__block {
   display: flex;

@@ -7,14 +7,16 @@
 		<link rel="preload" href="./assets/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 		<link rel="preload" href="./assets/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<meta name="keywords" content="art, street art, sculptures, contemporary art, art magazine, creative inspiration, artist stories">
+		<meta name="description" content="Explore a vibrant collection of art articles, featuring street art, sculptures, and more. Discover inspiring stories and creative expressions in our curated magazine.">
 		<title>FYRRE MAGAZINE Articles</title>
-		<script type="module" crossorigin="" src="./js/articles-page.min.js?v=1761224839455"></script>
-		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1761224839455">
-		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1761224839455">
-		<link rel="modulepreload" crossorigin="" href="./js/marquee.min.js?v=1761224839455">
-		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761224839455">
-		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761224839455">
-		<link rel="stylesheet" crossorigin="" href="./css/articles-page.min.css?v=1761224839455">
+		<script type="module" crossorigin="" src="./js/articles-page.min.js?v=1761482643587"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1761482643587">
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1761482643587">
+		<link rel="modulepreload" crossorigin="" href="./js/marquee.min.js?v=1761482643587">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1761482643587">
+		<link rel="stylesheet" crossorigin="" href="./css/marquee.min.css?v=1761482643587">
+		<link rel="stylesheet" crossorigin="" href="./css/articles-page.min.css?v=1761482643587">
 	</head>
 	<body>
 		<div class="wrapper">
@@ -59,19 +61,15 @@
 				</div>
 			</header>
 			<main class="page page--articles-page articles-page">
-				<div class="articles-page__title title-articles title-articles__container">
-					<picture>
-						<source media="(max-width: 600px)" srcset="./assets/img/titles/magazine-600.webp" type="image/webp">
-						<source media="(max-width: 1200px)" srcset="./assets/img/titles/magazine-1200.webp" type="image/webp">
-						<img class="title-articles__image" alt="Image" src="./assets/img/titles/magazine.webp">
-					</picture>
+				<div class="articles-page__title-articles title-articles title-articles__container">
+					<h1 class="title-articles__title title title--magazine">Magazine</h1>
 				</div>
 				<section class="articles-page__articles articles">
 					<div class="articles__container">
-						<div data-fls-tabs="" class="articles__categories categories tabs">
+						<div class="articles__categories categories">
 							<div class="categories__head">
-								<div class="categories__pretitle">Categories</div>
-								<nav class="categories__navigation">
+								<h2 class="categories__pretitle">Categories</h2>
+								<nav class="categories__navigation" aria-label="Filter by category">
 									<button type="button" class="label categories__nav-button" data-filter="all">All</button>
 									<button type="button" class="label categories__nav-button" data-filter="art">art</button>
 									<button type="button" class="label categories__nav-button" data-filter="street art">Street Art</button>
@@ -81,51 +79,18 @@
 							<div class="categories__content">
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
-										<div class="post-article__label label">art</div>
-									</div>
-									<div class="post-article__body">
-										<a href="#!" class="post-article__media">
-											<picture>
-												<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/hope-dies-last.webp">
-											</picture>
-										</a>
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Hope dies last</h3>
-										</a>
-										<div class="post-article__text text">
-											<p>
-												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
-                  bibendum ut. Porttitor leo a diam.
-											</p>
-										</div>
-									</div>
-									<div class="post-article__bottom">
-										<div class="post-article__info">
-											<div class="post-article__key key">Text</div>
-											<div class="post-article__value value">Jakob Gronberg</div>
-										</div>
-										<div class="post-article__info">
-											<div class="post-article__key key">Duration</div>
-											<div class="post-article__value value">1 Min</div>
-										</div>
-									</div>
-								</article>
-								<article class="categories__article post-article">
-									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/dont-close-your-eyes-little.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Hope Dies Last' article in FYRRE Magazine" src="./assets/img/articles/hope-dies-last.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Don’t close your eyes</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Hope dies last</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -147,18 +112,51 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
+										<div class="post-article__label label">art</div>
+									</div>
+									<a href="#!" class="post-article__media">
+										<picture>
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Don’t close your eyes' article in FYRRE Magazine" src="./assets/img/articles/dont-close-your-eyes-little.webp">
+										</picture>
+									</a>
+									<div class="post-article__body">
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Don’t close your eyes</a>
+										</h2>
+										<div class="post-article__text text">
+											<p>
+												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                  dolore magna aliqua. Egestas dui id ornare arcu odio ut sem. Cras ornare arcu dui vivamus arcu felis
+                  bibendum ut. Porttitor leo a diam.
+											</p>
+										</div>
+									</div>
+									<div class="post-article__bottom">
+										<div class="post-article__info">
+											<div class="post-article__key key">Text</div>
+											<div class="post-article__value value">Jakob Gronberg</div>
+										</div>
+										<div class="post-article__info">
+											<div class="post-article__key key">Duration</div>
+											<div class="post-article__value value">1 Min</div>
+										</div>
+									</div>
+								</article>
+								<article class="categories__article post-article">
+									<div class="post-article__head">
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">Sculptures</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-best-art-musems.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'The best art museums' article in FYRRE Magazine" src="./assets/img/articles/the-best-art-musems.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">The best art museums</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">The best art museums</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -180,18 +178,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-devil-in-details.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'The devil is the details' article in FYRRE Magazine" src="./assets/img/articles/the-devil-in-details.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">The devil is the details</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">The devil is the details</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -213,18 +211,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/an-indestructible-hope.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'An indestructible hope' article in FYRRE Magazine" src="./assets/img/articles/an-indestructible-hope.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">An indestructible hope</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">An indestructible hope</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -246,18 +244,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">street art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/street-art-festival.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Street art festival' article in FYRRE Magazine" src="./assets/img/articles/street-art-festival.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Street art festival</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Street art festival</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -279,18 +277,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">Sculptures</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/the-chains-of-our-lives.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'The chains of our lives' article in FYRRE Magazine" src="./assets/img/articles/the-chains-of-our-lives.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">The chains of our lives</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">The chains of our lives</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -312,18 +310,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/throgh-the-eyes-of-street-artists.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Through the eyes of street artists' article in FYRRE Magazine" src="./assets/img/articles/throgh-the-eyes-of-street-artists.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Through the eyes of street artists</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Through the eyes of street artists</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -345,18 +343,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">street art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/artists-who-want-to-rise-above.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Artists who want to rise above' article in FYRRE Magazine" src="./assets/img/articles/artists-who-want-to-rise-above.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Artists who want to rise above</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Artists who want to rise above</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -378,18 +376,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/secret-garden.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Secret garden' article in FYRRE Magazine" src="./assets/img/articles/secret-garden.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Secret garden</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Secret garden</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -411,18 +409,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/getting-real.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Getting real' article in FYRRE Magazine" src="./assets/img/articles/getting-real.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Getting real</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Getting real</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -444,18 +442,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">street art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/most-colorful-places.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Most colorful places' article in FYRRE Magazine" src="./assets/img/articles/most-colorful-places.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Most coloful places</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Most colorful places</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -477,18 +475,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">street art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/keep-on-smiling.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Keep on Smiling' article in FYRRE Magazine" src="./assets/img/articles/keep-on-smiling.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Keep on Smiling</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Keep on Smiling</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -510,18 +508,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/history-of-paper.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'History of Paper' article in FYRRE Magazine" src="./assets/img/articles/history-of-paper.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">History of Paper</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">History of Paper</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -543,18 +541,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">Sculptures</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/how-are-you-really.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'How are you, really?' article in FYRRE Magazine" src="./assets/img/articles/how-are-you-really.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">How are you, really?</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">How are you, really?</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -576,18 +574,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/beautyof-colors.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Beauty of Colors' article in FYRRE Magazine" src="./assets/img/articles/beautyof-colors.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Beauty of Colors</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Beauty of Colors</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -609,18 +607,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">art</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/colorful-future.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Colorful Future' article in FYRRE Magazine" src="./assets/img/articles/colorful-future.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Colorful Future</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Colorful Future</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
@@ -642,18 +640,18 @@
 								</article>
 								<article class="categories__article post-article">
 									<div class="post-article__head">
-										<div datatime="16-03-2022" class="post-article__date value">16. March 2022</div>
+										<time datetime="2022-03-16" class="post-article__date value">16. March 2022</time>
 										<div class="post-article__label label">Sculptures</div>
 									</div>
 									<a href="#!" class="post-article__media">
 										<picture>
-											<img class="post-article__image image-hover image-hover--article" alt="" src="./assets/img/articles/only-in-your-heart.webp">
+											<img class="post-article__image image-hover image-hover--article" alt="Artwork for 'Only in Your Heart' article in FYRRE Magazine" src="./assets/img/articles/only-in-your-heart.webp">
 										</picture>
 									</a>
 									<div class="post-article__body">
-										<a href="#!" class="post-article__link-title">
-											<h3 class="post-article__title title--mid">Only in Your Heart</h3>
-										</a>
+										<h2 class="post-article__title title--mid">
+											<a href="#!" class="post-article__link-title">Only in Your Heart</a>
+										</h2>
 										<div class="post-article__text text">
 											<p>
 												Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et

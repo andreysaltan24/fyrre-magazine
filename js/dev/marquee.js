@@ -1,4 +1,4 @@
-import { c as bodyLockToggle, e as bodyLockStatus } from "./common.min.js";
+import { b as bodyLockToggle, a as bodyLockStatus } from "./common.min.js";
 function menuInit() {
   document.addEventListener("click", function(e) {
     if (bodyLockStatus && e.target.closest("[data-fls-menu]")) {

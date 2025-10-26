@@ -6,6 +6,10 @@
   display: grid;
   grid-template-columns: minmax(min(21.875rem, 100%), 1fr) minmax(auto, 45.125rem);
 }
+.about__block-author {
+  position: sticky;
+  top: 0.9375rem;
+}
 .about__image {
   width: 100%;
   object-fit: cover;

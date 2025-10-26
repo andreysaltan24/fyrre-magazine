@@ -12,6 +12,10 @@
   display: grid;
   grid-template-columns: minmax(min(21.875rem, 100%), 1fr) minmax(auto, 45.125rem);
 }
+.episode__author {
+  position: sticky;
+  top: 0.9375rem;
+}
 .episode-sound__listen {
   display: flex;
   align-items: center;
