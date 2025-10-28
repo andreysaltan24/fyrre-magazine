@@ -186,6 +186,7 @@ body {
 .title--main {
   font-weight: 600;
   text-transform: uppercase;
+  text-align: center;
 }
 .title--big {
   line-height: 109%; /* 114/104 */
@@ -205,14 +206,17 @@ body {
 .title--authors {
   font-weight: 600;
   text-transform: uppercase;
+  text-align: center;
 }
 .title--magazine {
   font-weight: 600;
   text-transform: uppercase;
+  text-align: center;
 }
 .title--podcast {
   font-weight: 600;
   text-transform: uppercase;
+  text-align: center;
 }
 
 .text {
@@ -585,7 +589,7 @@ body {
     padding-inline: clamp( 0.4375rem , 0.35619918699375rem  +  0.406504065vw , 0.75rem );
   }
   .title--main {
-    font-size: clamp( 3.4375rem , -0.39989837398125rem  +  19.1869918699vw , 18.1875rem );
+    font-size: clamp( 3.4375rem , -0.302337398375rem  +  18.6991869919vw , 17.8125rem );
   }
   .title--big {
     font-size: clamp( 2.8125rem , 1.85315040650625rem  +  4.7967479675vw , 6.5rem );
@@ -683,7 +687,7 @@ body {
     padding-inline: 0.75rem;
   }
   .title--main {
-    font-size: 18.1875rem;
+    font-size: 17.8125rem;
   }
   .title--big {
     font-size: 6.5rem;
